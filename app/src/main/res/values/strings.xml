@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">TugasSensor</string>
+
+    <string name="section_camera">📷 Modul Kamera</string>
+    <string name="section_gps">📍 Modul GPS / Lokasi</string>
+    <string name="section_sensor">🌡️ Modul Sensor Lingkungan</string>
+
+    <string name="btn_take_photo">Ambil Gambar</string>
+    <string name="photo_placeholder">Foto akan ditampilkan di sini</string>
+
+    <string name="label_latitude">Latitude:</string>
+    <string name="label_longitude">Longitude:</string>
+    <string name="gps_waiting">Menunggu data lokasi…</string>
+    <string name="gps_value">%1$.6f</string>
+    <string name="gps_no_permission">Izin lokasi tidak diberikan</string>
+
+    <string name="sensor_active">Sensor aktif: %1$s</string>
+    <string name="sensor_value_celsius">%1$.1f °C</string>
+    <string name="sensor_value_fahrenheit">%1$.1f °F</string>
+    <string name="sensor_value_light">%1$.1f lux</string>
+    <string name="sensor_value_pressure">%1$.1f hPa</string>
+    <string name="sensor_value_humidity">%1$.1f %%</string>
+    <string name="sensor_not_available">Sensor lingkungan tidak tersedia di perangkat ini.\nSensor yang dicari: Ambient Temperature, Light, Pressure, Humidity.</string>
+    <string name="sensor_waiting">Menunggu data sensor…</string>
+
+    <string name="permission_camera_denied">Izin kamera ditolak. Tidak dapat mengambil foto.</string>
+    <string name="permission_location_denied">Izin lokasi ditolak. Tidak dapat menampilkan GPS.</string>
+</resources>
